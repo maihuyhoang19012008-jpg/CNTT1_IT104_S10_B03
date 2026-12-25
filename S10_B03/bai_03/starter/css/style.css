@@ -1,6 +1,4 @@
-/* Ô Mưa Phùn - kiểu của trang chủ */
 
-/* Bộ nhận diện */
 * {
   box-sizing: border-box;
 }
@@ -13,14 +11,12 @@ body {
   color: #1c2a36;
   background-color: #f4f7fa;
 }
-
 h1,
 h2,
 h3 {
   font-family: Quicksand, Arial, sans-serif;
   color: #1f5f8b;
 }
-
 .site-header {
   display: flex;
  flex-wrap: wrap;
@@ -31,7 +27,6 @@ h3 {
  border-bottom: 1px solid #d3dde6;
  background-color: #ffffff;
 }
-
 .logo {
   font-family: Quicksand, Arial, sans-serif;
  font-size: 1.5rem;
@@ -39,7 +34,6 @@ h3 {
  text-decoration: none;
   color: #1f5f8b;
 }
-
 .main-nav ul {
  display: flex;
   gap: 16px;
@@ -47,26 +41,22 @@ h3 {
  padding: 0;
  list-style: none;
 }
-
 .main-nav a {
  font-weight: 700;
  text-decoration: none;
  color: #1f5f8b;
 }
-
 .shop-tools {
  display: flex;
  flex-wrap: wrap;
  align-items: center;
  gap: 16px;
 }
-
 .search-form {
  display: flex;
  align-items: center;
  gap: 8px;
 }
-
 .cart-link {
   padding: 8px 16px;
   border-radius: 20px;
